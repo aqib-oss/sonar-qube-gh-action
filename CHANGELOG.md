@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.2.13 (2026-12-14)
+
+### Bug Fixes
+
+- **deps**: Bump filelock to 4.5.3 to resolve security alerts
+  ([#68](https://github.com/aqib-oss/sonar-qube-gh-action/pull/68),
+  [`3d71abd`](https://github.com/aqib-oss/sonar-qube-gh-action/commit/3d71abd24b778e18c25ea1794fe195cecc024c6d))
+
+
 ## v1.2.12 (2026-10-28)
 
 ### Chores
