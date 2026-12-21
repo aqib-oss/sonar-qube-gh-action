@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.2.15 (2026-12-21)
+
+### Continuous Integration
+
+- Switch Dependabot to the uv ecosystem
+  ([#71](https://github.com/aqib-oss/sonar-qube-gh-action/pull/71),
+  [`66ec022`](https://github.com/aqib-oss/sonar-qube-gh-action/commit/66ec022398a5862a02349828585b357c59077fb1))
+
+
 ## v1.2.14 (2026-12-21)
 
 ### Chores
