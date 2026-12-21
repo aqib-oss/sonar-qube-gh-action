@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.2.14 (2026-12-21)
+
+### Chores
+
+- **deps**: Update uv to 0.14.0 ([#70](https://github.com/aqib-oss/sonar-qube-gh-action/pull/70),
+  [`19f535c`](https://github.com/aqib-oss/sonar-qube-gh-action/commit/19f535c00b7aa940dee7cbd5b67fd54678538c7d))
+
+
 ## v1.2.13 (2026-12-14)
 
 ### Bug Fixes
