@@ -2,6 +2,18 @@
 
 <!-- version list -->
 
+## v1.2.16 (2026-12-21)
+
+### Testing
+
+- Check uv version pins match uv.lock
+  ([#73](https://github.com/aqib-oss/sonar-qube-gh-action/pull/73),
+  [`950ea9c`](https://github.com/aqib-oss/sonar-qube-gh-action/commit/950ea9c8ce5bb59afb862a6e2269f83da127a780))
+
+- Mark uv pin constants as Final ([#73](https://github.com/aqib-oss/sonar-qube-gh-action/pull/73),
+  [`950ea9c`](https://github.com/aqib-oss/sonar-qube-gh-action/commit/950ea9c8ce5bb59afb862a6e2269f83da127a780))
+
+
 ## v1.2.15 (2026-12-21)
 
 ### Continuous Integration
