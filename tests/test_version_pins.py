@@ -1,4 +1,4 @@
-"""Check that pinned uv and ruff versions match the ones locked in uv.lock."""
+"""Check that versions pinned outside uv.lock match the locked ones."""
 
 import re
 import tomllib
@@ -18,6 +18,12 @@ UV_PRE_COMMIT_PIN: Final[str] = (
 RUFF_PRE_COMMIT_PIN: Final[str] = (
     r"repo: \S+/ruff-pre-commit\n(?:(?!\s*- ).*\n)*?\s+rev: v?(\S+)"
 )
+PSR_ACTION_PIN: Final[str] = (
+    r"uses: python-semantic-release/python-semantic-release@v?(\S+)"
+)
+PSR_PUBLISH_ACTION_PIN: Final[str] = (
+    r"uses: python-semantic-release/publish-action@v?(\S+)"
+)
 
 
 def locked_version(package: str) -> str:
@@ -32,6 +38,16 @@ def locked_version(package: str) -> str:
         ("uv", ".github/workflows/main-workflow.yaml", SETUP_UV_PIN),
         ("uv", ".pre-commit-config.yaml", UV_PRE_COMMIT_PIN),
         ("ruff", ".pre-commit-config.yaml", RUFF_PRE_COMMIT_PIN),
+        (
+            "python-semantic-release",
+            ".github/workflows/main-workflow.yaml",
+            PSR_ACTION_PIN,
+        ),
+        (
+            "python-semantic-release",
+            ".github/workflows/main-workflow.yaml",
+            PSR_PUBLISH_ACTION_PIN,
+        ),
     ],
 )
 def test_pin_matches_lockfile(package: str, file: str, pattern: str):
