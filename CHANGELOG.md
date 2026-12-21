@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.2.19 (2026-12-21)
+
+### Testing
+
+- Check python-semantic-release pins match uv.lock
+  ([#75](https://github.com/aqib-oss/sonar-qube-gh-action/pull/75),
+  [`1883d34`](https://github.com/aqib-oss/sonar-qube-gh-action/commit/1883d34c7e8168cef6143b5a627610a66286992a))
+
+
 ## v1.2.18 (2026-12-21)
 
 ### Chores
