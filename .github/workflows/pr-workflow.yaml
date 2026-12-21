@@ -47,6 +47,8 @@ jobs:
         run: uv run pytest
 
       - name: SonarQube Cloud scan
+        # Dependabot runs can't read the Actions secrets this scan needs.
+        if: github.actor != 'dependabot[bot]'
         uses: SonarSource/sonarqube-scan-action@v8.4.0
         env:
           GITHUB_TOKEN: ${{ secrets.SEMVER_GH_TOKEN }}
