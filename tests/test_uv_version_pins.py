@@ -3,13 +3,18 @@
 import re
 import tomllib
 from pathlib import Path
+from typing import Final
 
 import pytest
 
-REPO_ROOT: Path = Path(__file__).resolve().parents[1]
+REPO_ROOT: Final[Path] = Path(__file__).resolve().parents[1]
 
-SETUP_UV_PIN: str = r"uses: astral-sh/setup-uv@.*\n(?:(?!\s*- ).*\n)*?\s+version: (\S+)"
-PRE_COMMIT_PIN: str = r"repo: \S+/uv-pre-commit\n(?:(?!\s*- ).*\n)*?\s+rev: (\S+)"
+SETUP_UV_PIN: Final[str] = (
+    r"uses: astral-sh/setup-uv@.*\n(?:(?!\s*- ).*\n)*?\s+version: (\S+)"
+)
+PRE_COMMIT_PIN: Final[str] = (
+    r"repo: \S+/uv-pre-commit\n(?:(?!\s*- ).*\n)*?\s+rev: (\S+)"
+)
 
 
 def locked_uv_version() -> str:
