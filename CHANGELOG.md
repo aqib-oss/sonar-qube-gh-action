@@ -2,6 +2,19 @@
 
 <!-- version list -->
 
+## v1.2.18 (2026-12-21)
+
+### Chores
+
+- **deps-dev**: Bump ruff from 0.17.3 to 0.17.8
+  ([#72](https://github.com/aqib-oss/sonar-qube-gh-action/pull/72),
+  [`9d72287`](https://github.com/aqib-oss/sonar-qube-gh-action/commit/9d722879e74aaf9e3a2be4ec9028f7948cf92766))
+
+- **deps-dev**: Bump ruff-pre-commit to v0.17.8
+  ([#72](https://github.com/aqib-oss/sonar-qube-gh-action/pull/72),
+  [`9d72287`](https://github.com/aqib-oss/sonar-qube-gh-action/commit/9d722879e74aaf9e3a2be4ec9028f7948cf92766))
+
+
 ## v1.2.17 (2026-12-21)
 
 ### Continuous Integration
