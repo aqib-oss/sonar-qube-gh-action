@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v1.2.17 (2026-12-21)
+
+### Continuous Integration
+
+- Skip Sonar scan on Dependabot PRs and check ruff pin
+  ([#74](https://github.com/aqib-oss/sonar-qube-gh-action/pull/74),
+  [`d98a76f`](https://github.com/aqib-oss/sonar-qube-gh-action/commit/d98a76f0bd1db6fc9573b10c21f2086b554294c6))
+
+
 ## v1.2.16 (2026-12-21)
 
 ### Testing
